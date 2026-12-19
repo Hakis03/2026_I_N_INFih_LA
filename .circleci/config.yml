@@ -10,6 +10,7 @@ jobs:
       - run: make lint
       - run: make test
 
+
 workflows:
   basic:
     jobs:
